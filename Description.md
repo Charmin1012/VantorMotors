@@ -1,0 +1,1 @@
+    Vantor Motors Theme Details: McLaren-inspired automotive design with primary orange palette (orange-400/500, amber-400/600 gradients), dark backgrounds (
