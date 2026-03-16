@@ -9,7 +9,8 @@ import Experience from "./pages/Experience";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Compare from "./pages/Compare";
-
+import Artura from "./pages/Artura";
+import ArturaConfigurator from "./pages/ArturaConfigurator";
 function App() {
   const [count, setCount] = useState(0)
 
@@ -20,13 +21,18 @@ function App() {
           <Header />
         </div>
         
-        <main className="z-0 pt-20 min-h-screen">
+        <main className="z-0 min-h-screen">
           <Routes>
-            <Route path="/home" element={<Home />} />
+            <Route path="/" element={<Home />} />
             <Route path="/experience" element={<Experience />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/compare" element={<Compare />} />
+            
+            <Route path="/model/artura/configurator" element={<ArturaConfigurator />} />
+            <Route path="/model/artura" element={<Artura />} />
+            <Route path="/model/spider" element={<Artura />} />
+            <Route path="/model/w1" element={<Artura />} />
           </Routes>
         </main>
         

@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Add to your globals.css or create a sticky-header class */
+.sticky-header {
+  @apply transition-all duration-300;
+  transition-timing-function: cubic-bezier(0.25,0.46,0.45,0.94);
+}
+
+.sticky-header.sticky {
+  @reference bg-black backdrop-blur-2xl border-b-orange-400/30 shadow-2xl shadow-black/50;
+}
+
+/* Hide scrollbar for webkit browsers */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
